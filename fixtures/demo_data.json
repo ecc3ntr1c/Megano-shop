@@ -1,0 +1,1691 @@
+[
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$W0sGJK95UXrvl1RAOzPYlx$W3Fu0gXqlKoyO/Vv6EaIWkmRRvvL/9TKzqkRY/AJTPY=",
+      "last_login": "2026-07-01T13:06:28.912Z",
+      "is_superuser": true,
+      "username": "admin",
+      "first_name": "Администратор",
+      "last_name": "Megano",
+      "email": "admin@example.com",
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2026-07-01T12:50:54.620Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$htiK54FeR2KHDpvJUjlPRX$V0nkJDFIgdY/kMjVQNQ/Kr+vtrUFt1SCszsoYBjyw2A=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "ivan@example.com",
+      "first_name": "Иван",
+      "last_name": "Иванов",
+      "email": "ivan@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-07-01T12:50:54.698Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$wTAlpGJVzVPxqxdw2zx4Kd$A8z5iw4NuFyM96cWCX0US9kR2gNcd8YUYit7of2u4no=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "anna@example.com",
+      "first_name": "Анна",
+      "last_name": "Петрова",
+      "email": "anna@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-07-01T12:50:54.771Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 4,
+    "fields": {
+      "password": "pbkdf2_sha256$1000000$57iZVLjte9qDJB5FZo0pvv$ALarbBfYRdriPn31Syi6HOuedoxjk2hT4bpOM2FUHTE=",
+      "last_login": null,
+      "is_superuser": false,
+      "username": "demo@example.com",
+      "first_name": "Демо",
+      "last_name": "Покупатель",
+      "email": "demo@example.com",
+      "is_staff": false,
+      "is_active": true,
+      "date_joined": "2026-07-01T12:50:54.846Z",
+      "groups": [],
+      "user_permissions": []
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 1,
+    "fields": {
+      "user": [
+        "admin"
+      ],
+      "phone": "79990000001",
+      "avatar": ""
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 2,
+    "fields": {
+      "user": [
+        "ivan@example.com"
+      ],
+      "phone": "79990000002",
+      "avatar": ""
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 3,
+    "fields": {
+      "user": [
+        "anna@example.com"
+      ],
+      "phone": "79990000003",
+      "avatar": ""
+    }
+  },
+  {
+    "model": "accounts.profile",
+    "pk": 4,
+    "fields": {
+      "user": [
+        "demo@example.com"
+      ],
+      "phone": "79990000004",
+      "avatar": ""
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 1,
+    "fields": {
+      "title": "Электроника",
+      "image": "",
+      "icon": "",
+      "parent": null,
+      "is_archived": false,
+      "sort_index": 1
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 2,
+    "fields": {
+      "title": "Телефоны",
+      "image": "",
+      "icon": "",
+      "parent": 1,
+      "is_archived": false,
+      "sort_index": 1
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 3,
+    "fields": {
+      "title": "Ноутбуки",
+      "image": "",
+      "icon": "",
+      "parent": 1,
+      "is_archived": false,
+      "sort_index": 2
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 4,
+    "fields": {
+      "title": "Планшеты",
+      "image": "",
+      "icon": "",
+      "parent": 1,
+      "is_archived": false,
+      "sort_index": 3
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 5,
+    "fields": {
+      "title": "Телевизоры и мониторы",
+      "image": "",
+      "icon": "",
+      "parent": 1,
+      "is_archived": false,
+      "sort_index": 4
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 6,
+    "fields": {
+      "title": "Аудиотехника",
+      "image": "",
+      "icon": "",
+      "parent": 1,
+      "is_archived": false,
+      "sort_index": 5
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 7,
+    "fields": {
+      "title": "Аксессуары",
+      "image": "",
+      "icon": "",
+      "parent": 1,
+      "is_archived": false,
+      "sort_index": 6
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 8,
+    "fields": {
+      "title": "Бытовая техника",
+      "image": "",
+      "icon": "",
+      "parent": null,
+      "is_archived": false,
+      "sort_index": 2
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 9,
+    "fields": {
+      "title": "Кухонная техника",
+      "image": "",
+      "icon": "",
+      "parent": 8,
+      "is_archived": false,
+      "sort_index": 1
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 10,
+    "fields": {
+      "title": "Климатическая техника",
+      "image": "",
+      "icon": "",
+      "parent": 8,
+      "is_archived": false,
+      "sort_index": 2
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 11,
+    "fields": {
+      "title": "Уход за домом",
+      "image": "",
+      "icon": "",
+      "parent": 8,
+      "is_archived": false,
+      "sort_index": 3
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 12,
+    "fields": {
+      "title": "Игры и развлечения",
+      "image": "",
+      "icon": "",
+      "parent": null,
+      "is_archived": false,
+      "sort_index": 3
+    }
+  },
+  {
+    "model": "catalog.category",
+    "pk": 13,
+    "fields": {
+      "title": "Игровые консоли",
+      "image": "",
+      "icon": "",
+      "parent": 12,
+      "is_archived": false,
+      "sort_index": 1
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 1,
+    "fields": {
+      "name": "Android"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 2,
+    "fields": {
+      "name": "iOS"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 3,
+    "fields": {
+      "name": "Windows"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 4,
+    "fields": {
+      "name": "Рабочий ноутбук"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 5,
+    "fields": {
+      "name": "Игровой ноутбук"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 6,
+    "fields": {
+      "name": "Бюджетный телефон"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 7,
+    "fields": {
+      "name": "Хорошая камера"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 8,
+    "fields": {
+      "name": "Планшет"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 9,
+    "fields": {
+      "name": "Телевизор"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 10,
+    "fields": {
+      "name": "Аудио"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 11,
+    "fields": {
+      "name": "Для дома"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 12,
+    "fields": {
+      "name": "Игры"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 13,
+    "fields": {
+      "name": "Ограниченный тираж"
+    }
+  },
+  {
+    "model": "catalog.tag",
+    "pk": 14,
+    "fields": {
+      "name": "Бесплатная доставка"
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 1,
+    "fields": {
+      "category": 2,
+      "title": "Xiaomi Redmi Note 14",
+      "description": "Недорогой смартфон с большим экраном и хорошей батареей.",
+      "price": "21990.00",
+      "count": 35,
+      "created_at": "2026-07-01T12:50:54.936Z",
+      "free_delivery": false,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 2,
+      "purchases_count": 15,
+      "is_archived": false,
+      "tags": [
+        1,
+        6
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 2,
+    "fields": {
+      "category": 2,
+      "title": "Google Pixel 10",
+      "description": "Смартфон с чистым Android и отличной камерой.",
+      "price": "69990.00",
+      "count": 18,
+      "created_at": "2026-07-01T12:50:54.940Z",
+      "free_delivery": true,
+      "limited": false,
+      "rating": "0.00",
+      "sort_index": 2,
+      "purchases_count": 11,
+      "is_archived": false,
+      "tags": [
+        1,
+        7
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 3,
+    "fields": {
+      "category": 2,
+      "title": "Realme GT Neo 7",
+      "description": "Производительный Android-смартфон для игр и повседневных задач.",
+      "price": "42990.00",
+      "count": 27,
+      "created_at": "2026-07-01T12:50:54.943Z",
+      "free_delivery": false,
+      "limited": false,
+      "rating": "0.00",
+      "sort_index": 3,
+      "purchases_count": 9,
+      "is_archived": false,
+      "tags": [
+        1,
+        7
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 4,
+    "fields": {
+      "category": 4,
+      "title": "Apple iPad Air 11",
+      "description": "Лёгкий планшет для учёбы, работы и творчества.",
+      "price": "64990.00",
+      "count": 14,
+      "created_at": "2026-07-01T12:50:54.945Z",
+      "free_delivery": true,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 3,
+      "purchases_count": 6,
+      "is_archived": false,
+      "tags": [
+        2,
+        8,
+        13
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 5,
+    "fields": {
+      "category": 4,
+      "title": "Samsung Galaxy Tab S10",
+      "description": "Android-планшет с ярким экраном и поддержкой стилуса.",
+      "price": "58990.00",
+      "count": 16,
+      "created_at": "2026-07-01T12:50:54.948Z",
+      "free_delivery": false,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 4,
+      "purchases_count": 5,
+      "is_archived": false,
+      "tags": [
+        1,
+        8
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 6,
+    "fields": {
+      "category": 3,
+      "title": "Lenovo ThinkPad E16",
+      "description": "Надёжный рабочий ноутбук для офиса и учёбы.",
+      "price": "74990.00",
+      "count": 22,
+      "created_at": "2026-07-01T12:50:54.950Z",
+      "free_delivery": true,
+      "limited": false,
+      "rating": "0.00",
+      "sort_index": 2,
+      "purchases_count": 18,
+      "is_archived": false,
+      "tags": [
+        3,
+        4,
+        14
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 7,
+    "fields": {
+      "category": 3,
+      "title": "HP Pavilion 15",
+      "description": "Универсальный ноутбук для дома, работы и мультимедиа.",
+      "price": "62990.00",
+      "count": 19,
+      "created_at": "2026-07-01T12:50:54.953Z",
+      "free_delivery": false,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 3,
+      "purchases_count": 7,
+      "is_archived": false,
+      "tags": [
+        3,
+        4
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 8,
+    "fields": {
+      "category": 3,
+      "title": "Huawei MateBook D16",
+      "description": "Тонкий ноутбук с большим экраном для работы и обучения.",
+      "price": "68990.00",
+      "count": 13,
+      "created_at": "2026-07-01T12:50:54.956Z",
+      "free_delivery": true,
+      "limited": false,
+      "rating": "0.00",
+      "sort_index": 4,
+      "purchases_count": 4,
+      "is_archived": false,
+      "tags": [
+        4,
+        14
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 9,
+    "fields": {
+      "category": 5,
+      "title": "LG UltraGear 27",
+      "description": "Игровой монитор 27 дюймов с высокой частотой обновления.",
+      "price": "34990.00",
+      "count": 25,
+      "created_at": "2026-07-01T12:50:54.959Z",
+      "free_delivery": false,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 5,
+      "purchases_count": 13,
+      "is_archived": false,
+      "tags": [
+        9,
+        12
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 10,
+    "fields": {
+      "category": 5,
+      "title": "Samsung Smart TV 55",
+      "description": "Большой телевизор со Smart TV для фильмов и игр.",
+      "price": "79990.00",
+      "count": 11,
+      "created_at": "2026-07-01T12:50:54.962Z",
+      "free_delivery": true,
+      "limited": false,
+      "rating": "0.00",
+      "sort_index": 5,
+      "purchases_count": 10,
+      "is_archived": false,
+      "tags": [
+        9
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 11,
+    "fields": {
+      "category": 6,
+      "title": "Sony WH-1000XM6",
+      "description": "Беспроводные наушники с активным шумоподавлением.",
+      "price": "39990.00",
+      "count": 30,
+      "created_at": "2026-07-01T12:50:54.964Z",
+      "free_delivery": false,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 6,
+      "purchases_count": 20,
+      "is_archived": false,
+      "tags": [
+        10,
+        13
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 12,
+    "fields": {
+      "category": 6,
+      "title": "JBL Flip 7",
+      "description": "Портативная колонка с влагозащитой и мощным звуком.",
+      "price": "12990.00",
+      "count": 40,
+      "created_at": "2026-07-01T12:50:54.967Z",
+      "free_delivery": false,
+      "limited": false,
+      "rating": "0.00",
+      "sort_index": 7,
+      "purchases_count": 12,
+      "is_archived": false,
+      "tags": [
+        10
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 13,
+    "fields": {
+      "category": 11,
+      "title": "Dyson V15 Detect",
+      "description": "Мощный беспроводной пылесос для ежедневной уборки.",
+      "price": "69990.00",
+      "count": 8,
+      "created_at": "2026-07-01T12:50:54.969Z",
+      "free_delivery": true,
+      "limited": false,
+      "rating": "0.00",
+      "sort_index": 8,
+      "purchases_count": 6,
+      "is_archived": false,
+      "tags": [
+        11,
+        14
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 14,
+    "fields": {
+      "category": 11,
+      "title": "Xiaomi Robot Vacuum X20",
+      "description": "Робот-пылесос с влажной уборкой и станцией самоочистки.",
+      "price": "54990.00",
+      "count": 17,
+      "created_at": "2026-07-01T12:50:54.971Z",
+      "free_delivery": false,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 8,
+      "purchases_count": 9,
+      "is_archived": false,
+      "tags": [
+        11
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 15,
+    "fields": {
+      "category": 9,
+      "title": "Bosch KGN39",
+      "description": "Вместительный холодильник с системой No Frost.",
+      "price": "74990.00",
+      "count": 9,
+      "created_at": "2026-07-01T12:50:54.974Z",
+      "free_delivery": true,
+      "limited": false,
+      "rating": "0.00",
+      "sort_index": 9,
+      "purchases_count": 3,
+      "is_archived": false,
+      "tags": [
+        11,
+        14
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 16,
+    "fields": {
+      "category": 13,
+      "title": "Sony PlayStation 5 Slim",
+      "description": "Игровая консоль нового поколения в компактном корпусе.",
+      "price": "64990.00",
+      "count": 21,
+      "created_at": "2026-07-01T12:50:54.976Z",
+      "free_delivery": false,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 2,
+      "purchases_count": 25,
+      "is_archived": false,
+      "tags": [
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "model": "catalog.product",
+    "pk": 17,
+    "fields": {
+      "category": 13,
+      "title": "Xbox Series X",
+      "description": "Мощная игровая консоль с поддержкой 4K-гейминга.",
+      "price": "59990.00",
+      "count": 15,
+      "created_at": "2026-07-01T12:50:54.979Z",
+      "free_delivery": false,
+      "limited": true,
+      "rating": "0.00",
+      "sort_index": 3,
+      "purchases_count": 19,
+      "is_archived": false,
+      "tags": [
+        12
+      ]
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 1,
+    "fields": {
+      "product": 1,
+      "src": "products/xiaomi_redmi_note_14.jpg",
+      "alt": "Xiaomi Redmi Note 14"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 2,
+    "fields": {
+      "product": 2,
+      "src": "products/google_pixel10.jpeg",
+      "alt": "Google Pixel 10"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 3,
+    "fields": {
+      "product": 3,
+      "src": "products/realme_gt_neo7.jpg",
+      "alt": "Realme GT Neo 7"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 4,
+    "fields": {
+      "product": 4,
+      "src": "products/apple_ipad_air11.jpeg",
+      "alt": "Apple iPad Air 11"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 5,
+    "fields": {
+      "product": 5,
+      "src": "products/samsung_tab_s10.jpeg",
+      "alt": "Samsung Galaxy Tab S10"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 6,
+    "fields": {
+      "product": 6,
+      "src": "products/lenovo_thinkpad_e16.jpeg",
+      "alt": "Lenovo ThinkPad E16"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 7,
+    "fields": {
+      "product": 7,
+      "src": "products/hp_pavilion_15.jpg",
+      "alt": "HP Pavilion 15"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 8,
+    "fields": {
+      "product": 8,
+      "src": "products/huawei_matebook_d16.jpg",
+      "alt": "Huawei MateBook D16"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 9,
+    "fields": {
+      "product": 9,
+      "src": "products/lg_ultragear_27.jpg",
+      "alt": "LG UltraGear 27"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 10,
+    "fields": {
+      "product": 10,
+      "src": "products/samsung_smart_tv55.jpg",
+      "alt": "Samsung Smart TV 55"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 11,
+    "fields": {
+      "product": 11,
+      "src": "products/sony_wh-1000xm6.jpg",
+      "alt": "Sony WH-1000XM6"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 12,
+    "fields": {
+      "product": 12,
+      "src": "products/jbl_flip7.jpeg",
+      "alt": "JBL Flip 7"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 13,
+    "fields": {
+      "product": 13,
+      "src": "products/dyson_v15_detect.jpeg",
+      "alt": "Dyson V15 Detect"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 14,
+    "fields": {
+      "product": 14,
+      "src": "products/xiaomi_robot_vacuum_x20.jpeg",
+      "alt": "Xiaomi Robot Vacuum X20"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 15,
+    "fields": {
+      "product": 15,
+      "src": "products/bosch_kgn39.jpeg",
+      "alt": "Bosch KGN39"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 16,
+    "fields": {
+      "product": 16,
+      "src": "products/playstation5_slim.jpg",
+      "alt": "Sony PlayStation 5 Slim"
+    }
+  },
+  {
+    "model": "catalog.productimage",
+    "pk": 17,
+    "fields": {
+      "product": 17,
+      "src": "products/xbox_series_x.jpeg",
+      "alt": "Xbox Series X"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 1,
+    "fields": {
+      "product": 1,
+      "name": "ОЗУ",
+      "value": "8 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 2,
+    "fields": {
+      "product": 1,
+      "name": "Память",
+      "value": "256 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 3,
+    "fields": {
+      "product": 1,
+      "name": "Батарея",
+      "value": "5000 mAh"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 4,
+    "fields": {
+      "product": 1,
+      "name": "Производитель",
+      "value": "Xiaomi"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 5,
+    "fields": {
+      "product": 2,
+      "name": "ОЗУ",
+      "value": "12 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 6,
+    "fields": {
+      "product": 2,
+      "name": "Память",
+      "value": "256 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 7,
+    "fields": {
+      "product": 2,
+      "name": "Батарея",
+      "value": "4800 mAh"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 8,
+    "fields": {
+      "product": 2,
+      "name": "Производитель",
+      "value": "Google"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 9,
+    "fields": {
+      "product": 3,
+      "name": "ОЗУ",
+      "value": "12 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 10,
+    "fields": {
+      "product": 3,
+      "name": "Память",
+      "value": "512 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 11,
+    "fields": {
+      "product": 3,
+      "name": "Батарея",
+      "value": "5200 mAh"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 12,
+    "fields": {
+      "product": 3,
+      "name": "Производитель",
+      "value": "Realme"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 13,
+    "fields": {
+      "product": 4,
+      "name": "Память",
+      "value": "256 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 14,
+    "fields": {
+      "product": 4,
+      "name": "Диагональ",
+      "value": "11 дюймов"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 15,
+    "fields": {
+      "product": 4,
+      "name": "Производитель",
+      "value": "Apple"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 16,
+    "fields": {
+      "product": 5,
+      "name": "Память",
+      "value": "256 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 17,
+    "fields": {
+      "product": 5,
+      "name": "Диагональ",
+      "value": "12.4 дюйма"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 18,
+    "fields": {
+      "product": 5,
+      "name": "Производитель",
+      "value": "Samsung"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 19,
+    "fields": {
+      "product": 6,
+      "name": "Процессор",
+      "value": "Intel Core i5"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 20,
+    "fields": {
+      "product": 6,
+      "name": "ОЗУ",
+      "value": "16 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 21,
+    "fields": {
+      "product": 6,
+      "name": "Память",
+      "value": "512 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 22,
+    "fields": {
+      "product": 6,
+      "name": "Операционная система",
+      "value": "Windows 11"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 23,
+    "fields": {
+      "product": 7,
+      "name": "Процессор",
+      "value": "AMD Ryzen 5"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 24,
+    "fields": {
+      "product": 7,
+      "name": "ОЗУ",
+      "value": "16 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 25,
+    "fields": {
+      "product": 7,
+      "name": "Память",
+      "value": "512 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 26,
+    "fields": {
+      "product": 7,
+      "name": "Операционная система",
+      "value": "Windows 11"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 27,
+    "fields": {
+      "product": 8,
+      "name": "Процессор",
+      "value": "Intel Core i5"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 28,
+    "fields": {
+      "product": 8,
+      "name": "ОЗУ",
+      "value": "16 Гб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 29,
+    "fields": {
+      "product": 8,
+      "name": "Память",
+      "value": "1 Тб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 30,
+    "fields": {
+      "product": 8,
+      "name": "Диагональ",
+      "value": "16 дюймов"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 31,
+    "fields": {
+      "product": 9,
+      "name": "Диагональ",
+      "value": "27 дюймов"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 32,
+    "fields": {
+      "product": 9,
+      "name": "Разрешение",
+      "value": "2560x1440"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 33,
+    "fields": {
+      "product": 9,
+      "name": "Частота",
+      "value": "165 Гц"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 34,
+    "fields": {
+      "product": 9,
+      "name": "Производитель",
+      "value": "LG"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 35,
+    "fields": {
+      "product": 10,
+      "name": "Диагональ",
+      "value": "55 дюймов"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 36,
+    "fields": {
+      "product": 10,
+      "name": "Разрешение",
+      "value": "4K"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 37,
+    "fields": {
+      "product": 10,
+      "name": "Производитель",
+      "value": "Samsung"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 38,
+    "fields": {
+      "product": 11,
+      "name": "Тип",
+      "value": "Беспроводные наушники"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 39,
+    "fields": {
+      "product": 11,
+      "name": "Подключение",
+      "value": "Bluetooth"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 40,
+    "fields": {
+      "product": 11,
+      "name": "Производитель",
+      "value": "Sony"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 41,
+    "fields": {
+      "product": 12,
+      "name": "Тип",
+      "value": "Портативная колонка"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 42,
+    "fields": {
+      "product": 12,
+      "name": "Подключение",
+      "value": "Bluetooth"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 43,
+    "fields": {
+      "product": 12,
+      "name": "Производитель",
+      "value": "JBL"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 44,
+    "fields": {
+      "product": 13,
+      "name": "Тип",
+      "value": "Пылесос"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 45,
+    "fields": {
+      "product": 13,
+      "name": "Питание",
+      "value": "Аккумулятор"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 46,
+    "fields": {
+      "product": 13,
+      "name": "Производитель",
+      "value": "Dyson"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 47,
+    "fields": {
+      "product": 14,
+      "name": "Тип",
+      "value": "Робот-пылесос"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 48,
+    "fields": {
+      "product": 14,
+      "name": "Уборка",
+      "value": "Сухая и влажная"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 49,
+    "fields": {
+      "product": 14,
+      "name": "Производитель",
+      "value": "Xiaomi"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 50,
+    "fields": {
+      "product": 15,
+      "name": "Тип",
+      "value": "Холодильник"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 51,
+    "fields": {
+      "product": 15,
+      "name": "Система",
+      "value": "No Frost"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 52,
+    "fields": {
+      "product": 15,
+      "name": "Производитель",
+      "value": "Bosch"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 53,
+    "fields": {
+      "product": 16,
+      "name": "Тип",
+      "value": "Игровая консоль"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 54,
+    "fields": {
+      "product": 16,
+      "name": "Память",
+      "value": "1 Тб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 55,
+    "fields": {
+      "product": 16,
+      "name": "Производитель",
+      "value": "Sony"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 56,
+    "fields": {
+      "product": 17,
+      "name": "Тип",
+      "value": "Игровая консоль"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 57,
+    "fields": {
+      "product": 17,
+      "name": "Память",
+      "value": "1 Тб"
+    }
+  },
+  {
+    "model": "catalog.specification",
+    "pk": 58,
+    "fields": {
+      "product": 17,
+      "name": "Производитель",
+      "value": "Microsoft"
+    }
+  },
+  {
+    "model": "catalog.review",
+    "pk": 1,
+    "fields": {
+      "product": 2,
+      "user": [
+        "ivan@example.com"
+      ],
+      "author": "Иван Иванов",
+      "email": "ivan@example.com",
+      "text": "Отличная камера и быстрый интерфейс.",
+      "rate": 5,
+      "created_at": "2026-07-01T12:50:54.984Z"
+    }
+  },
+  {
+    "model": "catalog.review",
+    "pk": 2,
+    "fields": {
+      "product": 6,
+      "user": [
+        "anna@example.com"
+      ],
+      "author": "Анна Петрова",
+      "email": "anna@example.com",
+      "text": "Хороший рабочий ноутбук, клавиатура удобная.",
+      "rate": 5,
+      "created_at": "2026-07-01T12:50:54.985Z"
+    }
+  },
+  {
+    "model": "catalog.review",
+    "pk": 3,
+    "fields": {
+      "product": 16,
+      "user": [
+        "demo@example.com"
+      ],
+      "author": "Демо Покупатель",
+      "email": "demo@example.com",
+      "text": "Игры запускаются быстро, консоль компактная.",
+      "rate": 5,
+      "created_at": "2026-07-01T12:50:54.985Z"
+    }
+  },
+  {
+    "model": "catalog.review",
+    "pk": 4,
+    "fields": {
+      "product": 11,
+      "user": [
+        "ivan@example.com"
+      ],
+      "author": "Иван Иванов",
+      "email": "ivan@example.com",
+      "text": "Очень хорошее шумоподавление.",
+      "rate": 4,
+      "created_at": "2026-07-01T12:50:54.986Z"
+    }
+  },
+  {
+    "model": "catalog.review",
+    "pk": 5,
+    "fields": {
+      "product": 14,
+      "user": [
+        "anna@example.com"
+      ],
+      "author": "Анна Петрова",
+      "email": "anna@example.com",
+      "text": "Удобно, что есть станция самоочистки.",
+      "rate": 5,
+      "created_at": "2026-07-01T12:50:54.987Z"
+    }
+  },
+  {
+    "model": "orders.sitesettings",
+    "pk": 1,
+    "fields": {
+      "standard_delivery_price": "200.00",
+      "free_delivery_threshold": "2000.00",
+      "express_delivery_price": "500.00"
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 1,
+    "fields": {
+      "user": [
+        "ivan@example.com"
+      ],
+      "full_name": "Иван Иванов",
+      "email": "ivan@example.com",
+      "phone": "79990000002",
+      "city": "Москва",
+      "address": "ул. Демонстрационная, д. 1",
+      "delivery_type": "ordinary",
+      "payment_type": "online",
+      "comment": "",
+      "total_cost": "104980.00",
+      "delivery_cost": "0.00",
+      "payment_status": "paid",
+      "payment_error": "",
+      "created_at": "2026-07-01T12:50:54.987Z",
+      "is_archived": false
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 2,
+    "fields": {
+      "user": [
+        "anna@example.com"
+      ],
+      "full_name": "Анна Петрова",
+      "email": "anna@example.com",
+      "phone": "79990000003",
+      "city": "Москва",
+      "address": "ул. Демонстрационная, д. 1",
+      "delivery_type": "express",
+      "payment_type": "someone",
+      "comment": "",
+      "total_cost": "83480.00",
+      "delivery_cost": "500.00",
+      "payment_status": "paid",
+      "payment_error": "",
+      "created_at": "2026-07-01T12:50:54.990Z",
+      "is_archived": false
+    }
+  },
+  {
+    "model": "orders.order",
+    "pk": 3,
+    "fields": {
+      "user": [
+        "demo@example.com"
+      ],
+      "full_name": "Демо Покупатель",
+      "email": "demo@example.com",
+      "phone": "79990000004",
+      "city": "Москва",
+      "address": "ул. Демонстрационная, д. 1",
+      "delivery_type": "ordinary",
+      "payment_type": "online",
+      "comment": "",
+      "total_cost": "59990.00",
+      "delivery_cost": "0.00",
+      "payment_status": "error",
+      "payment_error": "Оплата отклонена банком.",
+      "created_at": "2026-07-01T12:50:54.992Z",
+      "is_archived": false
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 1,
+    "fields": {
+      "order": 1,
+      "product": 2,
+      "quantity": 1,
+      "price": "69990.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 2,
+    "fields": {
+      "order": 1,
+      "product": 11,
+      "quantity": 1,
+      "price": "34990.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 3,
+    "fields": {
+      "order": 2,
+      "product": 6,
+      "quantity": 1,
+      "price": "69990.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 4,
+    "fields": {
+      "order": 2,
+      "product": 12,
+      "quantity": 1,
+      "price": "12990.00"
+    }
+  },
+  {
+    "model": "orders.orderitem",
+    "pk": 5,
+    "fields": {
+      "order": 3,
+      "product": 16,
+      "quantity": 1,
+      "price": "59990.00"
+    }
+  },
+  {
+    "model": "promotions.sale",
+    "pk": 1,
+    "fields": {
+      "product": 6,
+      "sale_price": "69990.00",
+      "date_from": "2026-01-01",
+      "date_to": "2026-12-31",
+      "is_active": true
+    }
+  },
+  {
+    "model": "promotions.sale",
+    "pk": 2,
+    "fields": {
+      "product": 16,
+      "sale_price": "59990.00",
+      "date_from": "2026-01-01",
+      "date_to": "2026-12-31",
+      "is_active": true
+    }
+  },
+  {
+    "model": "promotions.sale",
+    "pk": 3,
+    "fields": {
+      "product": 11,
+      "sale_price": "34990.00",
+      "date_from": "2026-01-01",
+      "date_to": "2026-12-31",
+      "is_active": true
+    }
+  },
+  {
+    "model": "promotions.banner",
+    "pk": 1,
+    "fields": {
+      "product": 2,
+      "title": "Смартфоны с отличной камерой",
+      "description": "Новые модели Android-смартфонов для фото и видео.",
+      "image": "",
+      "sort_index": 1,
+      "is_active": true
+    }
+  },
+  {
+    "model": "promotions.banner",
+    "pk": 2,
+    "fields": {
+      "product": 6,
+      "title": "Ноутбуки для работы",
+      "description": "Надёжные ноутбуки для офиса, учёбы и бизнеса.",
+      "image": "",
+      "sort_index": 2,
+      "is_active": true
+    }
+  },
+  {
+    "model": "promotions.banner",
+    "pk": 3,
+    "fields": {
+      "product": 16,
+      "title": "Игровые консоли",
+      "description": "Консоли и аксессуары для домашнего гейминга.",
+      "image": "",
+      "sort_index": 3,
+      "is_active": true
+    }
+  }
+]
