@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - master
+      - "**"
   pull_request:
     branches:
       - main
@@ -13,7 +14,7 @@ on:
 
 jobs:
   checks:
-    name: Lint, format, type check and tests
+    name: Lint, format, type check and Django check
     runs-on: ubuntu-latest
 
     steps:
@@ -23,14 +24,18 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v6
         with:
-          python-version: "3.11"
-          cache: "pip"
+          python-version: "3.14"
+          cache: "poetry"
+          cache-dependency-path: poetry.lock
+
+      - name: Install Poetry
+        run: |
+          python -m pip install --upgrade pip
+          pip install "poetry==2.4.1"
 
       - name: Install dependencies
         run: |
-          python -m pip install --upgrade pip
-          pip install poetry
-          poetry install --only main --no-interaction --no-ansi --no-root
+          poetry install --with dev --no-interaction --no-ansi --no-root
 
       - name: Ruff lint
         run: poetry run ruff check .
@@ -40,3 +45,6 @@ jobs:
 
       - name: Mypy type check
         run: poetry run mypy .
+
+      - name: Django project check
+        run: poetry run python manage.py check
