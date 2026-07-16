@@ -33,10 +33,10 @@ jobs:
           poetry install --only main --no-interaction --no-ansi --no-root
 
       - name: Ruff lint
-        run: ruff check .
+        run: poetry run ruff check .
 
       - name: Ruff format check
-        run: ruff format --check .
+        run: poetry run ruff format --check .
 
       - name: Mypy type check
-        run: mypy .
+        run: poetry run mypy .
