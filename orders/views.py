@@ -123,7 +123,7 @@ def basket_detail(request: Request):
 
     try:
         count = int(count)
-    except TypeError, ValueError:
+    except (TypeError, ValueError):
         return Response(
             {"detail": "Некорректное количество товара."},
             status=400,
