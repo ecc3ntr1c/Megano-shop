@@ -3,8 +3,6 @@ name: CI
 on:
   push:
     branches:
-      - main
-      - master
       - "**"
   pull_request:
     branches:
@@ -25,8 +23,6 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.14"
-          cache: "poetry"
-          cache-dependency-path: poetry.lock
 
       - name: Install Poetry
         run: |
